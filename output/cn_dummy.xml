@@ -8,7 +8,7 @@
     <display-name lang="zh">CCTV2</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" />
   </channel>
-  <channel id="CCTV3.cn@SD">
+  <channel id="CCTV3">
     <display-name lang="zh">CCTV3</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV3.png" />
   </channel>
@@ -22,7 +22,7 @@
   </channel>
   <channel id="CCTV5+">
     <display-name lang="zh">CCTV5+</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5+.png" />
+    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" />
   </channel>
   <channel id="CCTV6.cn@HD">
     <display-name lang="zh">CCTV6</display-name>
@@ -40,7 +40,7 @@
     <display-name lang="zh">CCTV9</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV9.png" />
   </channel>
-  <channel id="CCTV10">
+  <channel id="CCTV10.cn@SD">
     <display-name lang="zh">CCTV10</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png" />
   </channel>
@@ -63,6 +63,10 @@
   <channel id="CCTV15.cn@SD">
     <display-name lang="zh">CCTV15</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png" />
+  </channel>
+  <channel id="CCTV16">
+    <display-name lang="zh">CCTV16</display-name>
+    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV16.png" />
   </channel>
   <channel id="CCTV17.cn@HD">
     <display-name lang="zh">CCTV17</display-name>
@@ -124,6 +128,10 @@
     <display-name lang="zh">浙江卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/浙江卫视.png" />
   </channel>
+  <channel id="海南卫视">
+    <display-name lang="zh">海南卫视</display-name>
+    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/海南卫视.png" />
+  </channel>
   <channel id="深圳卫视">
     <display-name lang="zh">深圳卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/深圳卫视.png" />
@@ -180,6 +188,10 @@
     <display-name lang="zh">云南卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/云南卫视.png" />
   </channel>
+  <channel id="三沙卫视">
+    <display-name lang="zh">三沙卫视</display-name>
+    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/三沙卫视.png" />
+  </channel>
   <channel id="青海卫视">
     <display-name lang="zh">青海卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/青海卫视.png" />
@@ -220,7 +232,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="CCTV3.cn@SD">
+  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="CCTV3">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -252,7 +264,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="CCTV10">
+  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="CCTV10.cn@SD">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -273,6 +285,10 @@
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
   <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="CCTV15.cn@SD">
+    <title lang="zh">暂无节目单</title>
+    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
+  </programme>
+  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="CCTV16">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -336,6 +352,10 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
+  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="海南卫视">
+    <title lang="zh">暂无节目单</title>
+    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
+  </programme>
   <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="深圳卫视">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
@@ -389,6 +409,10 @@
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
   <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="云南卫视">
+    <title lang="zh">暂无节目单</title>
+    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
+  </programme>
+  <programme start="20261124000000 +0000" stop="20261204000000 +0000" channel="三沙卫视">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
