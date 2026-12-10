@@ -4,7 +4,7 @@
     <display-name lang="zh">CCTV1</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" />
   </channel>
-  <channel id="CCTV2.cn@SD">
+  <channel id="CCTV2">
     <display-name lang="zh">CCTV2</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV2.png" />
   </channel>
@@ -24,7 +24,7 @@
     <display-name lang="zh">CCTV5+</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV5.png" />
   </channel>
-  <channel id="CCTV6.cn@HD">
+  <channel id="CCTV6">
     <display-name lang="zh">CCTV6</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV6.png" />
   </channel>
@@ -60,7 +60,7 @@
     <display-name lang="zh">CCTV14</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV14.png" />
   </channel>
-  <channel id="CCTV15.cn@SD">
+  <channel id="CCTV15">
     <display-name lang="zh">CCTV15</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV15.png" />
   </channel>
@@ -71,10 +71,6 @@
   <channel id="CCTV17.cn@HD">
     <display-name lang="zh">CCTV17</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" />
-  </channel>
-  <channel id="CCTV4K">
-    <display-name lang="zh">CCTV4K</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" />
   </channel>
   <channel id="北京卫视">
     <display-name lang="zh">北京卫视</display-name>
@@ -232,7 +228,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV2.cn@SD">
+  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV2">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -252,7 +248,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV6.cn@HD">
+  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV6">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -288,7 +284,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV15.cn@SD">
+  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV15">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -297,10 +293,6 @@
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
   <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV17.cn@HD">
-    <title lang="zh">暂无节目单</title>
-    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
-  </programme>
-  <programme start="20261209000000 +0000" stop="20261219000000 +0000" channel="CCTV4K">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
