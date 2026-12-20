@@ -1,16 +1,16 @@
 {
   "source_url": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all_status.m3u8",
-  "source_entry_count": 482,
+  "source_entry_count": 440,
   "selected_channel_count": 57,
-  "removed_duplicate_count": 425,
+  "removed_duplicate_count": 383,
   "channels": [
     {
       "channel": "CCTV1",
-      "candidate_count": 10,
+      "candidate_count": 9,
       "selected_original_name": "CCTV1",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 30.0,
-      "selected_url": "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8"
     },
     {
       "channel": "CCTV2",
@@ -22,55 +22,55 @@
     },
     {
       "channel": "CCTV3",
-      "candidate_count": 15,
+      "candidate_count": 9,
       "selected_original_name": "CCTV3",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 37.0,
-      "selected_url": "http://125.42.150.191:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://45.192.97.170:8880/play/265869.m3u8"
     },
     {
       "channel": "CCTV4",
-      "candidate_count": 5,
+      "candidate_count": 7,
       "selected_original_name": "CCTV4",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 48.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 29.0,
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "CCTV5",
-      "candidate_count": 11,
+      "candidate_count": 8,
       "selected_original_name": "CCTV5",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 56.0,
-      "selected_url": "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://114.241.110.52:85/tsfile/live/5/1005_1.m3u8?key=txiptv"
     },
     {
       "channel": "CCTV5+",
-      "candidate_count": 5,
+      "candidate_count": 8,
       "selected_original_name": "CCTV5+",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 90.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8"
     },
     {
       "channel": "CCTV6",
-      "candidate_count": 13,
+      "candidate_count": 9,
       "selected_original_name": "CCTV6",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 47.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://8.138.7.223/so/tool/live/20261201111447_00005.m3u8"
     },
     {
       "channel": "CCTV7",
-      "candidate_count": 9,
+      "candidate_count": 10,
       "selected_original_name": "CCTV7",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 60.0,
-      "selected_url": "http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
     },
     {
       "channel": "CCTV8",
-      "candidate_count": 10,
+      "candidate_count": 6,
       "selected_original_name": "CCTV8",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
@@ -78,47 +78,47 @@
     },
     {
       "channel": "CCTV9",
-      "candidate_count": 13,
+      "candidate_count": 11,
       "selected_original_name": "CCTV9",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 30.0,
-      "selected_url": "http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8"
     },
     {
       "channel": "CCTV10",
-      "candidate_count": 15,
+      "candidate_count": 10,
       "selected_original_name": "CCTV10",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 30.0,
+      "selected_response_time_ms": 29.0,
       "selected_url": "http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "CCTV11",
-      "candidate_count": 8,
+      "candidate_count": 9,
       "selected_original_name": "CCTV11",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
+      "selected_response_time_ms": 30.0,
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "CCTV12",
-      "candidate_count": 10,
+      "candidate_count": 8,
       "selected_original_name": "CCTV12",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 27.0,
-      "selected_url": "http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://45.192.97.170:8880/play/265878.m3u8"
     },
     {
       "channel": "CCTV13",
       "candidate_count": 10,
-      "selected_original_name": "CCTV13",
+      "selected_original_name": "CCTV-13",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 28.0,
-      "selected_url": "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "https://event.pull.hebtv.com/jishi/cp1.m3u8"
     },
     {
       "channel": "CCTV14",
-      "candidate_count": 12,
+      "candidate_count": 9,
       "selected_original_name": "CCTV-14",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
@@ -126,39 +126,39 @@
     },
     {
       "channel": "CCTV15",
-      "candidate_count": 11,
+      "candidate_count": 9,
       "selected_original_name": "CCTV15",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8"
+      "selected_response_time_ms": 44.0,
+      "selected_url": "http://218.13.170.98:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "channel": "CCTV16",
       "candidate_count": 7,
-      "selected_original_name": "CCTV-16",
+      "selected_original_name": "CCTV16",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://173.208.234.146/live/cctv16.m3u8"
+      "selected_url": "http://173.208.212.130:8181/1080p/cctv16.m3u8"
     },
     {
       "channel": "CCTV17",
-      "candidate_count": 3,
-      "selected_original_name": "CCTV-17 (1080p)",
+      "candidate_count": 11,
+      "selected_original_name": "CCTV17",
       "selected_resolution": 1080,
-      "selected_response_time_ms": null,
-      "selected_url": "http://74.91.26.218:82/live/cctv17hd.m3u8"
+      "selected_response_time_ms": 45.0,
+      "selected_url": "http://218.13.170.98:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "channel": "CCTV4K",
-      "candidate_count": 3,
+      "candidate_count": 2,
       "selected_original_name": "CCTV4K",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://107.150.60.122/live/cctv4k.m3u8"
+      "selected_url": "http://107.150.60.122/live/cctv4ka.m3u8"
     },
     {
       "channel": "北京卫视",
-      "candidate_count": 3,
+      "candidate_count": 8,
       "selected_original_name": "北京卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 30.0,
@@ -174,99 +174,99 @@
     },
     {
       "channel": "东方卫视",
-      "candidate_count": 10,
+      "candidate_count": 5,
       "selected_original_name": "东方卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
+      "selected_response_time_ms": 30.0,
       "selected_url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "四川卫视",
-      "candidate_count": 11,
+      "candidate_count": 9,
       "selected_original_name": "四川卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 52.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0125_16.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://45.192.97.170:8880/play/265899.m3u8"
     },
     {
       "channel": "天津卫视",
-      "candidate_count": 3,
+      "candidate_count": 9,
       "selected_original_name": "天津卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8"
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "安徽卫视",
-      "candidate_count": 6,
+      "candidate_count": 4,
       "selected_original_name": "安徽卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
-      "selected_url": "http://114.241.110.52:85/tsfile/live/29/1029_1.m3u8?key=txiptv"
+      "selected_response_time_ms": 31.0,
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "山东卫视",
       "candidate_count": 3,
       "selected_original_name": "山东卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8"
+      "selected_response_time_ms": 30.0,
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "广东卫视",
-      "candidate_count": 5,
+      "candidate_count": 9,
       "selected_original_name": "广东卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://107.150.60.122/live/gdwshd.m3u8"
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "广西卫视",
-      "candidate_count": 10,
+      "candidate_count": 5,
       "selected_original_name": "广西卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8"
+      "selected_response_time_ms": 51.0,
+      "selected_url": "http://218.13.170.98:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "channel": "江苏卫视",
-      "candidate_count": 4,
+      "candidate_count": 7,
       "selected_original_name": "江苏卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://114.241.110.52:85/tsfile/live/32/1032_1.m3u8?key=txiptv"
+      "selected_url": "http://173.208.212.130:8181/1080p/jswshd.m3u8"
     },
     {
       "channel": "江西卫视",
-      "candidate_count": 7,
+      "candidate_count": 8,
       "selected_original_name": "江西卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://173.208.212.130:8181/1080p/jxwshd.m3u8"
+      "selected_url": "http://222.223.41.27:8888/hls/38/index.m3u8"
     },
     {
       "channel": "河北卫视",
-      "candidate_count": 10,
+      "candidate_count": 12,
       "selected_original_name": "河北卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 31.0,
+      "selected_response_time_ms": 30.0,
       "selected_url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "河南卫视",
-      "candidate_count": 13,
+      "candidate_count": 6,
       "selected_original_name": "河南卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=0600863fe3ef12574efff8d2e82e38d4&wsTime=1797537801"
+      "selected_url": "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=70cf3ccf06c499ffe57b36a701068e9f&wsTime=1797710601"
     },
     {
       "channel": "浙江卫视",
-      "candidate_count": 6,
+      "candidate_count": 10,
       "selected_original_name": "浙江卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 120.0,
-      "selected_url": "http://107.150.60.122/live/zjws4k.m3u8"
+      "selected_response_time_ms": 29.0,
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "海南卫视",
@@ -274,27 +274,27 @@
       "selected_original_name": "海南卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://222.89.19.39:808/hls/57/index.m3u8"
+      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8"
     },
     {
       "channel": "深圳卫视",
-      "candidate_count": 13,
+      "candidate_count": 5,
       "selected_original_name": "深圳卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 48.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0125_11.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 31.0,
+      "selected_url": "http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "湖北卫视",
-      "candidate_count": 5,
+      "candidate_count": 4,
       "selected_original_name": "湖北卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 28.0,
+      "selected_response_time_ms": 29.0,
       "selected_url": "http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "山西卫视",
-      "candidate_count": 15,
+      "candidate_count": 12,
       "selected_original_name": "山西卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
@@ -302,55 +302,55 @@
     },
     {
       "channel": "东南卫视",
-      "candidate_count": 7,
+      "candidate_count": 11,
       "selected_original_name": "东南卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+      "selected_url": "http://107.150.60.122/live/dnwshd.m3u8"
     },
     {
       "channel": "贵州卫视",
-      "candidate_count": 12,
+      "candidate_count": 11,
       "selected_original_name": "贵州卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 30.0,
+      "selected_response_time_ms": 29.0,
       "selected_url": "http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "辽宁卫视",
-      "candidate_count": 7,
+      "candidate_count": 1,
       "selected_original_name": "辽宁卫视",
-      "selected_resolution": 1080,
-      "selected_response_time_ms": 46.0,
-      "selected_url": "http://120.198.95.220:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&down=1"
+      "selected_resolution": 576,
+      "selected_response_time_ms": 39.0,
+      "selected_url": "http://112.99.193.34:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "channel": "重庆卫视",
-      "candidate_count": 6,
+      "candidate_count": 8,
       "selected_original_name": "重庆卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://45.192.97.170:8880/play/265885.m3u8"
+      "selected_url": "http://114.241.110.52:85/tsfile/live/42/1042_1.m3u8?key=txiptv"
     },
     {
       "channel": "黑龙江卫视",
-      "candidate_count": 11,
+      "candidate_count": 9,
       "selected_original_name": "黑龙江卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 31.0,
+      "selected_response_time_ms": 30.0,
       "selected_url": "http://112.123.243.37:50085/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "channel": "内蒙古卫视",
-      "candidate_count": 9,
+      "candidate_count": 2,
       "selected_original_name": "内蒙古卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://107.150.60.122/live/nmgws.m3u8"
+      "selected_url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
     },
     {
       "channel": "宁夏卫视",
-      "candidate_count": 12,
+      "candidate_count": 11,
       "selected_original_name": "宁夏卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
@@ -358,55 +358,55 @@
     },
     {
       "channel": "陕西卫视",
-      "candidate_count": 15,
+      "candidate_count": 13,
       "selected_original_name": "陕西卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8"
+      "selected_url": "http://45.192.97.170:8880/play/265898.m3u8"
     },
     {
       "channel": "甘肃卫视",
-      "candidate_count": 9,
+      "candidate_count": 13,
       "selected_original_name": "甘肃卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://173.208.212.130:8181/720p/gswshd.m3u8"
+      "selected_url": "http://107.150.60.122/live/gswshd.m3u8"
     },
     {
       "channel": "吉林卫视",
-      "candidate_count": 7,
+      "candidate_count": 13,
       "selected_original_name": "吉林卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8"
+      "selected_url": "http://45.192.97.170:8880/play/265906.m3u8"
     },
     {
       "channel": "云南卫视",
-      "candidate_count": 16,
+      "candidate_count": 11,
       "selected_original_name": "云南卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 50.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0125_18.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
     },
     {
       "channel": "三沙卫视",
       "candidate_count": 2,
       "selected_original_name": "三沙卫视",
-      "selected_resolution": 720,
+      "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8"
+      "selected_url": "http://107.150.60.122/live/ssws.m3u8"
     },
     {
       "channel": "青海卫视",
-      "candidate_count": 12,
+      "candidate_count": 5,
       "selected_original_name": "青海卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009"
+      "selected_url": "http://107.150.60.122/live/qhws.m3u8"
     },
     {
       "channel": "新疆卫视",
-      "candidate_count": 10,
+      "candidate_count": 9,
       "selected_original_name": "新疆卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
@@ -417,20 +417,20 @@
       "candidate_count": 15,
       "selected_original_name": "西藏卫视",
       "selected_resolution": 1080,
-      "selected_response_time_ms": 48.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0125_3.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_response_time_ms": 120.0,
+      "selected_url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8"
     },
     {
       "channel": "兵团卫视",
-      "candidate_count": 4,
+      "candidate_count": 6,
       "selected_original_name": "兵团卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
-      "selected_url": "http://192.151.150.154/live/btws.m3u8"
+      "selected_url": "http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "channel": "延边卫视",
-      "candidate_count": 4,
+      "candidate_count": 3,
       "selected_original_name": "延边卫视",
       "selected_resolution": 1080,
       "selected_response_time_ms": 120.0,
@@ -454,11 +454,11 @@
     },
     {
       "channel": "金鹰卡通",
-      "candidate_count": 4,
+      "candidate_count": 3,
       "selected_original_name": "金鹰卡通",
-      "selected_resolution": 1080,
-      "selected_response_time_ms": 46.0,
-      "selected_url": "http://59.39.89.130:60901/tsfile/live/0125_25.m3u8?key=txiptv&playlive=1&authid=0"
+      "selected_resolution": 576,
+      "selected_response_time_ms": 41.0,
+      "selected_url": "http://112.99.193.34:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0"
     }
   ]
 }
