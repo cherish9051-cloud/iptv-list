@@ -72,10 +72,6 @@
     <display-name lang="zh">CCTV17</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV17.png" />
   </channel>
-  <channel id="CCTV4K">
-    <display-name lang="zh">CCTV4K</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV4.png" />
-  </channel>
   <channel id="北京卫视">
     <display-name lang="zh">北京卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/北京卫视.png" />
@@ -218,11 +214,15 @@
   </channel>
   <channel id="凤凰中文">
     <display-name lang="zh">凤凰中文</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰中文.png" />
+    <icon src="https://live.fanmingming.com/tv/fenghuangzhongwen.png" />
   </channel>
   <channel id="凤凰资讯">
     <display-name lang="zh">凤凰资讯</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰资讯.png" />
+    <icon src="https://live.fanmingming.com/tv/fenghuangzixun.png" />
+  </channel>
+  <channel id="凤凰香港">
+    <display-name lang="zh">凤凰香港</display-name>
+    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰香港.png" />
   </channel>
   <channel id="金鹰卡通">
     <display-name lang="zh">金鹰卡通</display-name>
@@ -297,10 +297,6 @@
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
   <programme start="20261219000000 +0000" stop="20261229000000 +0000" channel="CCTV17.cn@HD">
-    <title lang="zh">暂无节目单</title>
-    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
-  </programme>
-  <programme start="20261219000000 +0000" stop="20261229000000 +0000" channel="CCTV4K">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -449,6 +445,10 @@
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
   <programme start="20261219000000 +0000" stop="20261229000000 +0000" channel="凤凰资讯">
+    <title lang="zh">暂无节目单</title>
+    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261229000000 +0000" channel="凤凰香港">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
