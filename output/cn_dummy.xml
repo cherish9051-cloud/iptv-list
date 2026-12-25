@@ -44,7 +44,7 @@
     <display-name lang="zh">CCTV10</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV10.png" />
   </channel>
-  <channel id="CCTV11">
+  <channel id="CCTV11.cn@SD">
     <display-name lang="zh">CCTV11</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV11.png" />
   </channel>
@@ -200,10 +200,6 @@
     <display-name lang="zh">青海卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/青海卫视.png" />
   </channel>
-  <channel id="新疆卫视">
-    <display-name lang="zh">新疆卫视</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/新疆卫视.png" />
-  </channel>
   <channel id="西藏卫视">
     <display-name lang="zh">西藏卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/西藏卫视.png" />
@@ -216,9 +212,9 @@
     <display-name lang="zh">延边卫视</display-name>
     <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/延边卫视.png" />
   </channel>
-  <channel id="星空卫视">
-    <display-name lang="zh">星空卫视</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/星空卫视.png" />
+  <channel id="凤凰中文">
+    <display-name lang="zh">凤凰中文</display-name>
+    <icon src="https://live.fanmingming.com/tv/fenghuangzhongwen.png" />
   </channel>
   <channel id="凤凰资讯">
     <display-name lang="zh">凤凰资讯</display-name>
@@ -230,7 +226,7 @@
   </channel>
   <channel id="金鹰卡通">
     <display-name lang="zh">金鹰卡通</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/金鹰卡通.png" />
+    <icon src="https://live.fanmingming.com/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" />
   </channel>
   <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="CCTV1.cn@SD">
     <title lang="zh">暂无节目单</title>
@@ -276,7 +272,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="CCTV11">
+  <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="CCTV11.cn@SD">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
@@ -432,10 +428,6 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="新疆卫视">
-    <title lang="zh">暂无节目单</title>
-    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
-  </programme>
   <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="西藏卫视">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
@@ -448,7 +440,7 @@
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
-  <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="星空卫视">
+  <programme start="20261224000000 +0000" stop="20270103000000 +0000" channel="凤凰中文">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
