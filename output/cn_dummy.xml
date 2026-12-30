@@ -2,7 +2,7 @@
 <tv generator-info-name="cherish9051-cloud/iptv-list" generator-info-url="https://github.com/cherish9051-cloud/iptv-list">
   <channel id="CCTV1.cn@SD">
     <display-name lang="zh">CCTV1</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/CCTV1.png" />
+    <icon src="https://i.imgur.com/TpA3cUl.png" />
   </channel>
   <channel id="CCTV2.cn@SD">
     <display-name lang="zh">CCTV2</display-name>
@@ -223,10 +223,6 @@
   <channel id="凤凰资讯">
     <display-name lang="zh">凤凰资讯</display-name>
     <icon src="https://live.fanmingming.com/tv/fenghuangzixun.png" />
-  </channel>
-  <channel id="凤凰香港">
-    <display-name lang="zh">凤凰香港</display-name>
-    <icon src="https://gitee.com/mytv-android/myTVlogo/raw/main/img/凤凰香港.png" />
   </channel>
   <channel id="金鹰卡通">
     <display-name lang="zh">金鹰卡通</display-name>
@@ -453,10 +449,6 @@
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
   <programme start="20261229000000 +0000" stop="20270108000000 +0000" channel="凤凰资讯">
-    <title lang="zh">暂无节目单</title>
-    <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
-  </programme>
-  <programme start="20261229000000 +0000" stop="20270108000000 +0000" channel="凤凰香港">
     <title lang="zh">暂无节目单</title>
     <desc lang="zh">该频道暂未配置真实 EPG，本条目用于 Threadfin 频道映射。</desc>
   </programme>
